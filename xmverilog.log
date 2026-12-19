@@ -1,0 +1,163 @@
+xmverilog(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xmverilog	22.09-s003: Started on Nov 11, 2026 at 16:34:29 IST
+xmverilog
+	-sv
+	tb_single.sv
+	axi4lite.v
+	+access+rw
+	+gui
+	+TEST=test_basic
+DEFINE n61 /home/cmos/Documents/n61
+|
+xmverilog: *W,DLCPTH (../cds.lib,7): cds.lib Invalid path '/home/cmos/Documents/n61' (cds.lib command ignored).
+DEFINE n61 /home/cmos/Documents/n61
+|
+xmverilog: *W,DLCPTH (../cds.lib,7): cds.lib Invalid path '/home/cmos/Documents/n61' (cds.lib command ignored).
+DEFINE n61 /home/cmos/Documents/n61
+|
+xmverilog: *W,DLCPTH (../cds.lib,7): cds.lib Invalid path '/home/cmos/Documents/n61' (cds.lib command ignored).
+DEFINE n61 /home/cmos/Documents/n61
+|
+xmverilog: *W,DLCPTH (../cds.lib,7): cds.lib Invalid path '/home/cmos/Documents/n61' (cds.lib command ignored).
+DEFINE n61 /home/cmos/Documents/n61
+|
+xmverilog: *W,DLCPTH (../cds.lib,7): cds.lib Invalid path '/home/cmos/Documents/n61' (cds.lib command ignored).
+DEFINE n61 /home/cmos/Documents/n61
+|
+xmverilog: *W,DLCPTH (../cds.lib,7): cds.lib Invalid path '/home/cmos/Documents/n61' (cds.lib command ignored).
+DEFINE n61 /home/cmos/Documents/n61
+|
+xmsim: *W,DLCPTH (../cds.lib,7): cds.lib Invalid path '/home/cmos/Documents/n61' (cds.lib command ignored).
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+SVSEED default: 1
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb_top.test tb_top.vifs -depth 2 -all
+Created probe 1
+xcelium> probe -create -shm tb_top -depth all -all
+xmsim: *W,PRLDYN: The design contains dynamic objects. The "-all" option excludes dynamic objects to improve performance. To enable probing of dynamic objects the "-all -dynamic" options should be added to the probe command.
+Created probe 2
+xcelium> run
+DW=32 AW=32 NREGS=16 TEST=test_basic
+
+######## test_basic ########
+[test_basic] concurrent=0 rand_ready=0 bp=1..0 dly<=0 wr=50% legal=100% junk_start=0%
+[test_basic] tb slave: ready<=3 lat<=3 slverr=10% decerr=5%
+xmsim: *W,OLDURR: The default algorithm for $urandom_range and randcase is used. It can have distribution problems..
+---- scoreboard SLV.sb ----
+  writes    : 32 pass, 0 fail
+  reads     : 32 pass, 0 fail
+  responses : 64 OKAY, 0 SLVERR
+  requests  : 64 ok, 0 mismatch, 0 extra
+  extra rsp : 0, missing: 0
+  resets    : 1 (0 in-flight dropped)
+  errors    : 0
+--------------------------------------------------------------------
+ FUNCTIONAL COVERAGE SLV.cov  (samples: 32 wr, 32 rd, 1 reset)
+   cg_write : xmsim: *N,COVNSM: (File: ./tb_single.sv, Line: 1694):(Time: 4375 NS + 0) Sampling of covergroup type "axi_coverage::cg_write" (./tb_single.sv:1548), referred in the statement is not enabled. As a result, coverage methods get_coverage(), get_inst_coverage(), get_hitcount(), and get_inst_hitcount() will return 0 coverage.
+  0.00 %
+   cg_lane  : xmsim: *N,COVNSM: (File: ./tb_single.sv, Line: 1695):(Time: 4375 NS + 0) Sampling of covergroup type "axi_coverage::cg_lane" (./tb_single.sv:1574), referred in the statement is not enabled. As a result, coverage methods get_coverage(), get_inst_coverage(), get_hitcount(), and get_inst_hitcount() will return 0 coverage.
+  0.00 %
+   cg_read  : xmsim: *N,COVNSM: (File: ./tb_single.sv, Line: 1696):(Time: 4375 NS + 0) Sampling of covergroup type "axi_coverage::cg_read" (./tb_single.sv:1580), referred in the statement is not enabled. As a result, coverage methods get_coverage(), get_inst_coverage(), get_hitcount(), and get_inst_hitcount() will return 0 coverage.
+  0.00 %
+   cg_reset : xmsim: *N,COVNSM: (File: ./tb_single.sv, Line: 1697):(Time: 4375 NS + 0) Sampling of covergroup type "axi_coverage::cg_reset" (./tb_single.sv:1610), referred in the statement is not enabled. As a result, coverage methods get_coverage(), get_inst_coverage(), get_hitcount(), and get_inst_hitcount() will return 0 coverage.
+  0.00 %
+     cg_write.cp_addr      :   0.00 %
+     cg_write.cp_idx       :   0.00 %
+     cg_write.cp_off       :   0.00 %
+     cg_write.cp_strb      :   0.00 %
+     cg_write.cp_data      :   0.00 %
+     cg_write.cp_resp      :   0.00 %
+     cg_write.cp_prot      :   0.00 %
+     cg_write.cp_order     :   0.00 %
+     cg_write.cp_skew      :   0.00 %
+     cg_write.cp_blat      :   0.00 %
+     cg_write.cp_gap       :   0.00 %
+     cg_write.x_addr_strb  :   0.00 %
+     cg_write.x_addr_resp  :   0.00 %
+     cg_write.x_order_blat :   0.00 %
+     cg_lane.cp_lane       :   0.00 %
+     cg_read.cp_addr       :   0.00 %
+     cg_read.cp_idx        :   0.00 %
+     cg_read.cp_off        :   0.00 %
+     cg_read.cp_resp       :   0.00 %
+     cg_read.cp_prot       :   0.00 %
+     cg_read.cp_data       :   0.00 %
+     cg_read.cp_rlat       :   0.00 %
+     cg_read.cp_gap        :   0.00 %
+     cg_read.cp_rawg       :   0.00 %
+     cg_read.cp_coll       :   0.00 %
+     cg_read.x_addr_resp   :   0.00 %
+     cg_read.x_rlat_coll   :   0.00 %
+     cg_reset.cp_wr        :   0.00 %
+     cg_reset.cp_rd        :   0.00 %
+     cg_reset.cp_valid     :   0.00 %
+     cg_reset.x_wr_rd      :   0.00 %
+--------------------------------------------------------------------
+---- scoreboard SYS.sb ----
+  writes    : 32 pass, 0 fail
+  reads     : 32 pass, 0 fail
+  responses : 64 OKAY, 0 SLVERR
+  requests  : 64 ok, 0 mismatch, 0 extra
+  extra rsp : 0, missing: 0
+  resets    : 1 (0 in-flight dropped)
+  errors    : 0
+--------------------------------------------------------------------
+ FUNCTIONAL COVERAGE SYS.cov  (samples: 64 cmd, 1 reset)
+   cg_cmd       : xmsim: *N,COVNSM: (File: ./tb_single.sv, Line: 1805):(Time: 4375 NS + 0) Sampling of covergroup type "cmd_coverage::cg_cmd" (./tb_single.sv:1752), referred in the statement is not enabled. As a result, coverage methods get_coverage(), get_inst_coverage(), get_hitcount(), and get_inst_hitcount() will return 0 coverage.
+  0.00 %
+   cg_cmd_reset : xmsim: *N,COVNSM: (File: ./tb_single.sv, Line: 1806):(Time: 4375 NS + 0) Sampling of covergroup type "cmd_coverage::cg_cmd_reset" (./tb_single.sv:1767), referred in the statement is not enabled. As a result, coverage methods get_coverage(), get_inst_coverage(), get_hitcount(), and get_inst_hitcount() will return 0 coverage.
+  0.00 %
+     cg_cmd.cp_kind      :   0.00 %
+     cg_cmd.cp_addr      :   0.00 %
+     cg_cmd.cp_resp      :   0.00 %
+     cg_cmd.cp_strb      :   0.00 %
+     cg_cmd.cp_data      :   0.00 %
+     cg_cmd.cp_gap       :   0.00 %
+     cg_cmd.cp_junk      :   0.00 %
+     cg_cmd.x_kind_addr  :   0.00 %
+     cg_cmd.x_kind_resp  :   0.00 %
+     cg_cmd.x_kind_junk  :   0.00 %
+     cg_cmd_reset.cp_busy:   0.00 %
+--------------------------------------------------------------------
+  cmd starts ignored while busy: 0 (driven 0)
+---- compatibility SYS.link ----
+  commands matched to bus : 64 pass, 0 fail
+  dropped by reset        : 0
+  errors                  : 0
+---- compatibility MST.sb ----
+  commands matched to bus : 64 pass, 0 fail
+  dropped by reset        : 0
+  errors                  : 0
+  tb slave: 32 writes, 32 reads, 8 SLVERR, 3 DECERR returned
+--------------------------------------------------------------------
+ FUNCTIONAL COVERAGE MST.cov  (samples: 64)
+   cg_compat : xmsim: *N,COVNSM: (File: ./tb_single.sv, Line: 1882):(Time: 4375 NS + 0) Sampling of covergroup type "compat_cov::cg_compat" (./tb_single.sv:1842), referred in the statement is not enabled. As a result, coverage methods get_coverage(), get_inst_coverage(), get_hitcount(), and get_inst_hitcount() will return 0 coverage.
+  0.00 %
+     cg_compat.cp_kind         :   0.00 %
+     cg_compat.cp_resp         :   0.00 %
+     cg_compat.cp_aw_wait      :   0.00 %
+     cg_compat.cp_w_wait       :   0.00 %
+     cg_compat.cp_ar_wait      :   0.00 %
+     cg_compat.cp_order        :   0.00 %
+     cg_compat.cp_rsp_wait     :   0.00 %
+     cg_compat.x_kind_resp     :   0.00 %
+     cg_compat.x_kind_rsp_wait :   0.00 %
+     cg_compat.x_aw_w_wait     :   0.00 %
+--------------------------------------------------------------------
+========================================
+ test_basic: checked SLV=64 SYS=64 (link 64) MST=64
+ scoreboard errors 0, compatibility errors 0, assertion errors 0, tb errors 0
+ TEST PASSED
+========================================
+Simulation complete via $finish(1) at time 4375 NS + 0
+./tb_single.sv:3433     $finish;
+xcelium> ^C
+xcelium> exit
+TOOL:	xmverilog	22.09-s003: Exiting on Nov 11, 2026 at 16:48:09 IST  (total: 00:13:40)

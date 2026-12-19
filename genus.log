@@ -1,0 +1,182 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[16:49:03.275897] Configured Lic search path (21.01-s002): 5280@<license-server>
+
+Version: 21.14-s082_1, built Thu Jun 23 02:02:08 PDT 2022
+Options: 
+Date:    Wed Nov 11 16:49:03 2026
+Host:    pescad-08.pes.edu (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (8cores*8cpus*1physical cpu*Intel(R) Core(TM) i7-9700 CPU @ 3.00GHz 12288KB) (32492392KB)
+PID:     259492
+OS:      Red Hat Enterprise Linux release 8.7 (Ootpa)
+
+
+[16:49:05.218032] Periodic Lic check successful
+[16:49:05.218034] Feature usage summary:
+[16:49:05.218034] Genus_Synthesis
+Checking out license: Genus_Synthesis
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Loading tool scripts...
+Finished loading tool scripts (18 seconds elapsed).
+
+WARNING: This version of the tool is 1602 days old.
+@genus:root: 1> read_libs ./saed90nm_typ.lib
+
+Threads Configured:3
+Warning : Missing clock pin in the sequential cell. [LBR-525]
+        : Clock pin absent in sequential cell(s) 'LNANDX1' (File /home/cmos/axi_cadence/saed90nm_typ.lib, Line 43702)
+        : Sequential timing checks, such as 'setup_rising' or 'hold_rising', on flop and latch cells require a clock pin. Verify that the 'clock' attribute of the clock pin is set to 'true' or that the clock pin has a 'clocked_on' attribute.
+Warning : Missing clock pin in the sequential cell. [LBR-525]
+        : Clock pin absent in sequential cell(s) 'LNANDX2' (File /home/cmos/axi_cadence/saed90nm_typ.lib, Line 44073)
+Warning : An attribute is used before it is defined. [LBR-511]
+        : The library level attribute default_operating_conditions on line 87881 is defined after at least one cell definition. The attribute will be ignored. (File /home/cmos/axi_cadence/saed90nm_typ.lib)
+Warning : An attribute is used before it is defined. [LBR-511]
+        : The library level attribute default_wire_load on line 87882 is defined after at least one cell definition. The attribute will be ignored. (File /home/cmos/axi_cadence/saed90nm_typ.lib)
+Warning : An attribute is used before it is defined. [LBR-511]
+        : The library level attribute default_wire_load_selection on line 87883 is defined after at least one cell definition. The attribute will be ignored. (File /home/cmos/axi_cadence/saed90nm_typ.lib)
+
+  Message Summary for Library saed90nm_typ.lib:
+  *********************************************
+  Missing clock pin in the sequential cell. [LBR-525]: 2
+  Missing a function attribute in the output pin definition. [LBR-518]: 20
+  An attribute is used before it is defined. [LBR-511]: 3
+  An unsupported construct was detected in this library. [LBR-40]: 16
+  *********************************************
+ 
+Warning : Ignoring unsupported lu_table_template. [LBR-403]
+        : Ignoring lu_table_template index type (input_voltage).
+        : LBR-403 is issued when an unsupported lu_table_template is encountered by GENUS.
+Info    : Created nominal operating condition. [LBR-412]
+        : Operating condition '_nominal_' was created for the PVT values (1.000000, 1.200000, 25.000000) in library 'saed90nm_typ.lib'.
+        : The nominal operating condition is represented, either by the nominal PVT values specified in the library source (via nom_process,nom_voltage and nom_temperature respectively), or by the default PVT values (1.0,1.0,1.0).
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'ANTENNA' must have an output pin.
+        : Add the missing output pin(s), then reload the library. Else the library cell will be marked as timing model i.e. unusable. Timing_model means that the cell does not have any defined function. If there is no output pin, Genus will mark library cell as unusable i.e. the attribute 'usable' will be marked to 'false' on the libcell. Therefore, the cell is not used for mapping and it will not be picked up from the library for synthesis. If you query the attribute 'unusable_reason' on the libcell; result will be: 'Library cell has no output pins.'Note: The message LBR-9 is only for the logical pins and not for the power_ground pins. Genus will depend upon the output function defined in the pin group (output pin) of the cell, to use it for mapping. The pg_pin will not have any function defined.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'ANTENNA' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'BUSKP' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'BUSKP' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'CLOAD1' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'CLOAD1' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DCAP' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DCAP' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DHFILLHLH2' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DHFILLHLH2' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DHFILLHLHLS11' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DHFILLHLHLS11' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DHFILLLHL2' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'DHFILLLHL2' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'HEADX16' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'HEADX16' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'HEADX2' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'HEADX2' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'HEADX32' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'HEADX32' must have an output pin.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'LBR-9'.
+Warning : Malformed test_cell. [LBR-64]
+        : Unusable test_cell in 'SDFFSSRX1'.  Ignoring the test_cell.
+        : Review the definition of the test_cell's function or its parent library-cell's function.  An inconsistency between the two may exist.
+Warning : Malformed test_cell. [LBR-64]
+        : Unusable test_cell in 'SDFFSSRX2'.  Ignoring the test_cell.
+@genus:root: 2> read_hdl -sv {axi4lite.v }
+@genus:root: 3> read_hdl -sv {axi4lite.v }
+module axi4lite_1 #(
+                |
+Warning : Replacing previously read Verilog description. [VLOGPT-6]
+        : Replacing Verilog description 'axi4lite_1' with Verilog module in file 'axi4lite.v' on line 9, column 17.
+        : A Verilog description is replaced when a new description of the same name and same library is read again.
+    Verilog descriptions are:
+       module
+       macromodule
+       configuration
+    SystemVerilog adds the following descriptions:
+       interface
+       program
+       package.
+module axi4lite_master #(
+                     |
+Warning : Replacing previously read Verilog description. [VLOGPT-6]
+        : Replacing Verilog description 'axi4lite_master' with Verilog module in file 'axi4lite.v' on line 205, column 22.
+module axi_lite #(
+              |
+Warning : Replacing previously read Verilog description. [VLOGPT-6]
+        : Replacing Verilog description 'axi_lite' with Verilog module in file 'axi4lite.v' on line 364, column 15.
+Warning : Replacing previously read Verilog module or VHDL entity. [HPT-76]
+        : Replacing Verilog module 'axi4lite_1' in library 'default' with newly read Verilog module 'axi4lite_1' in the same library in file 'axi4lite.v' on line 9.
+        : A newly read VHDL entity replaces any previously read Verilog module or VHDL entity in the same library if its name matches (case-insensitively) the existing module or entity.
+    For instance:
+        VHDL 'foo'                  replaces  VHDL {'FOO' or 'foo' or 'Foo' or ...} in the same library
+        VHDL 'foo' (in any library) replaces  Verilog {'FOO' or 'foo' or 'Foo' or ...} in the same library
+ 
+A newly read Verilog module replaces any previously read Verilog module if its name matches (case-sensitively) that module.  Further, it replaces any previously read VHDL entity in the same library if its name matches (case -insensitively) that entity.
+    For instance:
+        Verilog 'foo' replaces    VHDL {'FOO' or 'foo' or 'Foo' or ...} in the same library
+        Verilog 'foo' replaces    Verilog 'foo' only
+    In addition:
+        Verilog 'foo' does not replace Verilog 'FOO' and the two remain as distinct modules.
+Warning : Replacing previously read Verilog module or VHDL entity. [HPT-76]
+        : Replacing Verilog module 'axi4lite_master' in library 'default' with newly read Verilog module 'axi4lite_master' in the same library in file 'axi4lite.v' on line 205.
+Warning : Replacing previously read Verilog module or VHDL entity. [HPT-76]
+        : Replacing Verilog module 'axi_lite' in library 'default' with newly read Verilog module 'axi_lite' in the same library in file 'axi4lite.v' on line 364.
+@genus:root: 4> read_hdl -sv { axi4lite.v }
+module axi4lite_1 #(
+                |
+Warning : Replacing previously read Verilog description. [VLOGPT-6]
+        : Replacing Verilog description 'axi4lite_1' with Verilog module in file 'axi4lite.v' on line 9, column 17.
+module axi4lite_master #(
+                     |
+Warning : Replacing previously read Verilog description. [VLOGPT-6]
+        : Replacing Verilog description 'axi4lite_master' with Verilog module in file 'axi4lite.v' on line 205, column 22.
+module axi_lite #(
+              |
+Warning : Replacing previously read Verilog description. [VLOGPT-6]
+        : Replacing Verilog description 'axi_lite' with Verilog module in file 'axi4lite.v' on line 364, column 15.
+Warning : Replacing previously read Verilog module or VHDL entity. [HPT-76]
+        : Replacing Verilog module 'axi4lite_1' in library 'default' with newly read Verilog module 'axi4lite_1' in the same library in file 'axi4lite.v' on line 9.
+Warning : Replacing previously read Verilog module or VHDL entity. [HPT-76]
+        : Replacing Verilog module 'axi4lite_master' in library 'default' with newly read Verilog module 'axi4lite_master' in the same library in file 'axi4lite.v' on line 205.
+Warning : Replacing previously read Verilog module or VHDL entity. [HPT-76]
+        : Replacing Verilog module 'axi_lite' in library 'default' with newly read Verilog module 'axi_lite' in the same library in file 'axi4lite.v' on line 364.
+@genus:root: 5> elaborate axi4lite.v
+  Library has 122 usable logic and 54 usable sequential lib-cells.
+Error   : Could not find an HDL design. [CDFG-210] [elaborate]
+        : The design is 'axi4lite.v'.
+        : This error may happen if you read a set of files, and you try to elaborate a design which description is not part of the files read. To fix this, check the name of the design you want to elaborate, or check if you have read all the expected RTL files.
+UM:   flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   elaborate
+1
+@genus:root: 6> get_db designs
+
+Lic Summary:
+[17:10:55.237771] Cdslmd servers: cadence-c2s
+[17:10:55.237779] Feature usage summary:
+[17:10:55.237779] Genus_Synthesis
+
+Normal exit.

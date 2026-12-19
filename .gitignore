@@ -1,0 +1,11 @@
+# Restricted / confidential foundry library
+saed90nm_typ.lib
+
+# Local environment / license configuration
+cshrc_c
+
+# Cadence simulation build caches and GUI state
+xcelium.d/
+INCA_libs/
+.simvision/
+*.lock

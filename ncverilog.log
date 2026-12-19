@@ -1,0 +1,75 @@
+ncverilog(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+TOOL:	ncverilog	15.20-s086: Started on Nov 11, 2026 at 15:53:59 IST
+ncverilog
+	tb_single.sv
+	axi4lite.v
+	+access+rw
+	+gui
+DEFINE n61 /home/cmos/Documents/n61
+|
+ncverilog: *W,DLCPTH (../cds.lib,7): cds.lib Invalid path '/home/cmos/Documents/n61' (cds.lib command ignored).
+DEFINE n61 /home/cmos/Documents/n61
+|
+ncverilog: *W,DLCPTH (../cds.lib,7): cds.lib Invalid path '/home/cmos/Documents/n61' (cds.lib command ignored).
+DEFINE n61 /home/cmos/Documents/n61
+|
+ncverilog: *W,DLCPTH (../cds.lib,7): cds.lib Invalid path '/home/cmos/Documents/n61' (cds.lib command ignored).
+DEFINE n61 /home/cmos/Documents/n61
+|
+ncverilog: *W,DLCPTH (../cds.lib,7): cds.lib Invalid path '/home/cmos/Documents/n61' (cds.lib command ignored).
+DEFINE n61 /home/cmos/Documents/n61
+|
+ncverilog: *W,DLCPTH (../cds.lib,7): cds.lib Invalid path '/home/cmos/Documents/n61' (cds.lib command ignored).
+DEFINE n61 /home/cmos/Documents/n61
+|
+ncvlog: *W,DLCPTH (../cds.lib,7): cds.lib Invalid path '/home/cmos/Documents/n61' (cds.lib command ignored).
+file: tb_single.sv
+	module worklib.tb_top:sv
+		errors: 0, warnings: 0
+file: axi4lite.v
+	module worklib.axi4lite_1:v
+		errors: 0, warnings: 0
+	module worklib.axi4lite_master:v
+		errors: 0, warnings: 0
+	module worklib.axi_lite:v
+		errors: 0, warnings: 0
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 1
+DEFINE n61 /home/cmos/Documents/n61
+|
+ncverilog: *W,DLCPTH (../cds.lib,7): cds.lib Invalid path '/home/cmos/Documents/n61' (cds.lib command ignored).
+DEFINE n61 /home/cmos/Documents/n61
+|
+ncverilog: *W,DLCPTH (../cds.lib,7): cds.lib Invalid path '/home/cmos/Documents/n61' (cds.lib command ignored).
+DEFINE n61 /home/cmos/Documents/n61
+|
+ncelab: *W,DLCPTH (../cds.lib,7): cds.lib Invalid path '/home/cmos/Documents/n61' (cds.lib command ignored).
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+ncelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: ...........
+            $error("AXI4-Lite benchmark supports DATA_WIDTH=32 or 64");
+                 |
+ncelab: *E,NOTSYT (./axi4lite.v,83|17): Unrecognized system task or function (did not match built-in or user-defined names) [2.7.4(IEEE Std 1364-2001)].
+If item was defined in a shared-object library, the problem could be:
+libvpi.so: cannot open shared object file: No such file or directory or file is not valid ELFCLASS64 library.
+libpli.so: cannot open shared object file: No such file or directory or file is not valid ELFCLASS64 library..
+            $error("C_NUM_REGS must be at least 1");
+                 |
+ncelab: *E,NOTSYT (./axi4lite.v,85|17): Unrecognized system task or function (did not match built-in or user-defined names) [2.7.4(IEEE Std 1364-2001)].
+            $error("C_S_AXI_ADDR_WIDTH is too small for DATA_WIDTH");
+                 |
+ncelab: *E,NOTSYT (./axi4lite.v,87|17): Unrecognized system task or function (did not match built-in or user-defined names) [2.7.4(IEEE Std 1364-2001)].
+..
+            $error("AXI4-Lite benchmark supports DATA_WIDTH=32 or 64");
+                 |
+ncelab: *E,NOTSYT (./axi4lite.v,83|17): Unrecognized system task or function (did not match built-in or user-defined names) [2.7.4(IEEE Std 1364-2001)].
+            $error("C_NUM_REGS must be at least 1");
+                 |
+ncelab: *E,NOTSYT (./axi4lite.v,85|17): Unrecognized system task or function (did not match built-in or user-defined names) [2.7.4(IEEE Std 1364-2001)].
+            $error("C_S_AXI_ADDR_WIDTH is too small for DATA_WIDTH");
+                 |
+ncelab: *E,NOTSYT (./axi4lite.v,87|17): Unrecognized system task or function (did not match built-in or user-defined names) [2.7.4(IEEE Std 1364-2001)].
+....... Done
+ncverilog: *E,ELBERR: Error during elaboration (status 1), exiting.
+TOOL:	ncverilog	15.20-s086: Exiting on Nov 11, 2026 at 15:54:01 IST  (total: 00:00:02)

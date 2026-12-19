@@ -1,0 +1,6 @@
+s1(11Nov2026:15:55:13):  xmverilog tb_single.sv axi4lite.v +access+rw +gui 
+s2(11Nov2026:16:02:39):  xmverilog -sv tb_single.sv axi4lite.v +access+rw +gui 
+s3(11Nov2026:16:23:56):  xmverilog -sv tb_single.sv axi4lite.v +access+rw +gui +TEST=test_basic 
+s4(11Nov2026:16:28:12):  xmverilog -sv tb_single.sv axi4lite.v +access+rw +gui +TEST=test_basic +WAVES 
+s5(11Nov2026:16:31:33):  xmverilog -sv tb_single.sv axi4lite.v +access+rw +gui +TEST=test_basic 
+s6(11Nov2026:16:34:29):  xmverilog -sv tb_single.sv axi4lite.v +access+rw +gui +TEST=test_basic 

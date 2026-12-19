@@ -12,6 +12,8 @@
 
 Parameterized **AMBA AXI4-Lite** master, register-bank slave, and integrated master–slave subsystem designed in Verilog, verified in SystemVerilog using **Cadence Xcelium** (`22.09-s003`), and synthesized using **Cadence Genus** (`21.14-s082_1`) on the **SAED 90 nm** typical cell library.
 
+<img width="1728" height="2304" alt="Gemini_Generated_Image_3a59f9f17947e205" src="https://github.com/user-attachments/assets/0db215e9-2ad1-4671-8c18-3f6ed764eaad" />
+
 ---
 
 ## Results at a Glance
